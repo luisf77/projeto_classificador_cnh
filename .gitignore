@@ -1,0 +1,11 @@
+# Ignorar datasets, imagens e pastas pesadas
+data/dataset_classes/
+data/dataset_classes.zip
+data/imagens_geradas_mistas/
+data/imagens_transformadas/
+scripts/data/imagens_geradas_mistas/
+scripts/data/imagens_transformadas/
+*.csv
+__pycache__/
+.venv/
+env/
